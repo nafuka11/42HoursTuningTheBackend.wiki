@@ -17,3 +17,12 @@ show tables;
 # categoryテーブルの件数を表示
 select count(*) from category;
 ```
+
+## Q&A
+
+### mysqlのクエリの変更をもとに戻したいときどうする？
+- restoreOnly.shを実行
+
+### 変更を反映したいときはどうする？
+- `development/mysql/sql/` に `V2.sql` を追加してテスト。
+- 改善されてそうなら、 `V1.sql` に変更を反映してコミットする。
