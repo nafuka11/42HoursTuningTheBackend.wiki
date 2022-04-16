@@ -16,6 +16,12 @@ use app;
 show tables;
 # categoryテーブルの件数を表示
 select count(*) from category;
+# mysql終了
+\q
+```
+```
+# bash終了
+exit
 ```
 
 ## Q&A
