@@ -27,7 +27,7 @@ exit
 ## Q&A
 
 ### mysqlのクエリの変更をもとに戻したいときどうする？
-- restoreOnly.shを実行
+- restoreOnly.shを実行しましょう。
 
 ### 変更を反映したいときはどうする？
 - `development/mysql/sql/` に `V2.sql` を追加してテスト。
