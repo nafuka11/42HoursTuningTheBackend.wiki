@@ -19,7 +19,7 @@ select count(*) from category;
 # mysql終了
 \q
 ```
-```
+```bash
 # bash終了
 exit
 ```
